@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title> Zahra Fazli Portfolio </title>
+<link rel="stylesheet" href="style1.css">
+</head>
+
+<body>
+<header class="header">
+  <a href="#home" class="logo">
+    <img src="./image/logo.png" class="logo-icon" alt="logo">
+    Zahra Fazli
+  </a>
+<nav class="navbar">
+    <a href="#home" class="active">Home</a>
+
+    <a href="./resume.pdf" class="active">Resume</a>
+       
+    <a href="#gallery" class="active">Gallary</a>
+    
+    <a href="#contact" class="active">Contact</a>
+</nav>
+</header>
+
+<section class="home" id="home" style="background-color:#fff5e2;"> 
+
+ <div class="home-content ">
+  
+  <h1>Sunify</h1>
+  <p>
+    keep balance between mind and body with personalized mental wellness<br>
+    support and guided exercise programs.managing stress,healthy habits, <br>
+    or improving your overall well-being. Sunify is designed to help you<br>
+     feel stronger, calmer, and more confident every day.<br>
+  </p>
+
+
+  <div class="btn-group">
+    <a href="resume.pdf" class="btn" target="_blank">Case study 🡢</a>
+  </div>
+  
+</div>
+<div class="home-img">
+    <img src="./image/zzz.png" alt="">
+</div>
+</section>
+
+<section id="gallery">
+
+  <div class="nj-topbar">
+    <div class="nj-brand"><em>Sunify Journey</em></div>
+    <div class="nj-pill">Step <span id="njNum">1</span> of 11</div>
+  </div>
+
+  <div class="nj-prog-bar">
+    <div class="nj-prog-fill" id="njFill" style="width:10%"></div>
+  </div>
+
+  <div class="nj-content">
+    <div class="nj-left"  id="njLeft"></div>
+    <div class="nj-right" id="njRight"></div>
+  </div>
+
+  <div class="nj-nav">
+    <div class="nj-dots" id="njDots"></div>
+    <div class="nj-btn-row">
+      <button class="nj-btn nj-btn-prev" id="njPrev" disabled>&#8592; Previous</button>
+      <button class="nj-btn nj-btn-next" id="njNext">Next &#8594;</button>
+      <button class="nj-btn nj-btn-done" id="njDone">&#10022; Restart</button>
+    </div>
+  </div>
+
+</section>
+  
+<section class="contact" id="contact">
+        <div> <h2 class="autoShow">Contact me</h2> 
+            <a href="https://www.linkedin.com/in/zahra-fazli-b592a3343/" target="_blank">
+                <img src="./image/linkedin-svg.svg" >
+            </a>
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=zfazli1111@gmail.com" target="_blank">
+                <img src="./image/gmail-svg-svg.svg" >
+            </a>
+            
+            <a href="https://t.me/rebelcel" target="_blank">
+                <img src="./image/telegram-svg.svg" >
+            </a>
+
+        </div>
+  
+</section>
+
+<footer class="footer">
+    <div class="cl"> <p class="copyright">
+        © Zahra Fazli  |  All Rights Reserved
+  </p></div>
+  
+</footer>
+
+<div class="nj-lightbox" id="njLightbox" role="dialog" aria-modal="true" aria-label="Image enlarged">
+    <button class="nj-lb-close" id="njLbClose" aria-label="Close">&#x2715;</button>
+    <img class="nj-lb-img" id="njLbImg" src="" alt=""/>
+  </div>
+  <script>
+    (function(){
+    const steps=[
+      {eyebrow:"Step 01",title:"", desc:"<b>about Logo</b><br> Sunflower follows the light to grow.<br>it turns toward the sun, drawing strength from its light. Inspired by this natural resilience, we empower you to nurture your mental and physical well-being, helping you grow, thrive, and bloom every day.<br><br>🌻 Growth & Personal Development<br>🌻 Energy & Vitality<br>🌻 Positivity & Happiness<br>🌻 Hope & Healing",images:[{url:"./image/intro-logo.jpg",label:"Logo"}]},
+      {eyebrow:"Step 02 ",title:"",desc:"<b>Intro</b><br>getting initial information to get better and help more efficently based on : <br> ✅ User Activity <br> ✅ User challanges <br> ✅ User demand",images:[{url:"./image/intro-phone0.jpg",label:"intro"},{url:"./image/intro-phone1.jpg",label:"intro"},{url:"./image/intro-phone2.jpg",label:"intro"},{url:"./image/intro-phone3.jpg",label:"intro"}]},
+      {eyebrow:"Step 03",title:"",desc:"✔️ Sign up section.",images:[{url:"./image/signin.jpg",label:"sign up"}]},
+      {eyebrow:"Step 04",title:"",desc:"<b>Home</b><br> At home section users can add what they need including overall health, motivation and etc..<br>user can edit and prioritize items and use Ai for better experience.",images:[{url:"./image/home-health.jpg",label:"overal health"},{url:"./image/home-motivation.jpg",label:"motivation"},{url:"./image/home-emotion.jpg",label:"emotions"},{url:"./image/home-daily.jpg",label:"daily routine"}]},
+      {eyebrow:"Step 05 ",title:"",desc:"✔️ Add or remove items",images:[{url:"./image/homeedit.jpg",label:"home edit"}]},
+      {eyebrow:"Step 06 ",title:"",desc:" <b>Explore</b><br>Here users access to relaxing sounds, games and guides.swipe to left for more.",images:[{url:"./image/sounds.jpg",label:"sounds"},{url:"./image/games.jpg",label:"games"},{url:"./image/guid.jpg",label:"Jungle Canopy"}]},
+      {eyebrow:"Step 07 ",title:"",desc:"<b>Activity</b><br>This section contains Track, Journal, Favorite<br> here users can track their overall health, emotions and etc statement in different timelines.",tags:["Wetlands","Carbon Sink","Migration"],images:[{url:"./image/track.jpg",label:"track"},{url:"./image/mood-track.jpg",label:"mood track"},{url:"./image/track-weekly.jpg",label:"track weekly"}]},
+      {eyebrow:"Step 08 ",title:"",desc:"<b>Journal</b><br>Here users create, edit or remove jourals based on their feelings.",tags:["Grassland","Migration","Fire"],images:[{url:"./image/journal1.jpg",label:"journal"},{url:"./image/journal.jpg",label:"journal"}]},
+      {eyebrow:"Step 09 ",title:"",desc:"<b>Favorite</b><br>Users can add their favorite items here.",images:[{url:"./image/favorite.jpg",label:"favorite"}]},
+      {eyebrow:"Step 10 ",title:"",desc:"<b>Profile</b><br>At user profile you can customize your flower and it feels and grows as you do.",images:[{url:"./image/Account.jpg",label:"account"}]},
+      {eyebrow:"Step 11 ",title:"",desc:"<b>Ai assistant</b><br> Users can talk with their ai assistant for better and professional experience.",images:[{url:"./image/aii.jpg",label:"ai"}]}
+    ];
+    
+    let cur=0;
+const total=steps.length;
+const njLeft=document.getElementById('njLeft');
+const njRight=document.getElementById('njRight');
+const njDots=document.getElementById('njDots');
+const njPrev=document.getElementById('njPrev');
+const njNext=document.getElementById('njNext');
+const njDone=document.getElementById('njDone');
+const njFill=document.getElementById('njFill');
+const njNum=document.getElementById('njNum');
+
+steps.forEach((s,i)=>{
+  // text slide
+  const slide=document.createElement('div');
+  slide.className='nj-slide'+(i===0?' nj-active':'');
+  slide.innerHTML=
+    `<p class="nj-desc">${s.desc}</p>`;
+  njLeft.appendChild(slide);
+
+  // image group
+  const group=document.createElement('div');
+  group.className='nj-img-group'+(i===0?' nj-active':'');
+  s.images.forEach(img=>{
+    const wrap=document.createElement('div');
+    wrap.className='nj-img-wrap';
+    wrap.addEventListener('click', () => openLightbox(img.url, img.label));
+    const el=document.createElement('img');
+    el.src=img.url; el.alt=img.label; el.loading=i===0?'eager':'lazy';
+    const lbl=document.createElement('div');
+    lbl.className='nj-img-label'; lbl.textContent=img.label;
+    wrap.appendChild(el); wrap.appendChild(lbl); group.appendChild(wrap);
+  });
+  njRight.appendChild(group);
+
+  // dot
+  const dot=document.createElement('button');
+  dot.className='nj-dot'+(i===0?' nj-active':'');
+  dot.setAttribute('aria-label',`Step ${i+1}`);
+  dot.addEventListener('click',()=>goTo(i));
+  njDots.appendChild(dot);
+});
+
+const slides=njLeft.querySelectorAll('.nj-slide');
+const groups=njRight.querySelectorAll('.nj-img-group');
+const dots=njDots.querySelectorAll('.nj-dot');
+
+function goTo(next){
+  if(next===cur)return;
+  const prev=cur;
+  slides[prev].classList.add('nj-exit');
+  setTimeout(()=>slides[prev].classList.remove('nj-active','nj-exit'),620);
+  groups[prev].classList.remove('nj-active');
+  dots[prev].classList.remove('nj-active');
+  cur=next;
+  slides[cur].classList.add('nj-active');
+  groups[cur].classList.add('nj-active');
+  dots[cur].classList.add('nj-active');
+  njFill.style.width=`${((cur+1)/total)*100}%`;
+  njNum.textContent=cur+1;
+  njPrev.disabled=cur===0;
+  const last=cur===total-1;
+  njNext.style.display=last?'none':'';
+  njDone.classList.toggle('nj-show',last);
+}
+
+njPrev.addEventListener('click',()=>{if(cur>0)goTo(cur-1);});
+njNext.addEventListener('click',()=>{if(cur<total-1)goTo(cur+1);});
+njDone.addEventListener('click',()=>{
+  slides[cur].classList.remove('nj-active');
+  groups[cur].classList.remove('nj-active');
+  dots[cur].classList.remove('nj-active');
+  cur=0;
+  slides[0].classList.add('nj-active');
+  groups[0].classList.add('nj-active');
+  dots[0].classList.add('nj-active');
+  njFill.style.width='10%'; njNum.textContent=1;
+  njPrev.disabled=true; njNext.style.display=''; njDone.classList.remove('nj-show');
+});
+
+document.addEventListener('keydown',e=>{
+  const r=document.getElementById('gallery').getBoundingClientRect();
+  if(r.bottom<0||r.top>window.innerHeight)return;
+  if(e.key==='ArrowRight'&&cur<total-1)goTo(cur+1);
+  else if(e.key==='ArrowLeft'&&cur>0)goTo(cur-1);
+});
+
+/* ── LIGHTBOX ── */
+const lb      = document.getElementById('njLightbox');
+const lbImg   = document.getElementById('njLbImg');
+const lbClose = document.getElementById('njLbClose');
+
+function openLightbox(src, alt) {
+  lbImg.src = src.replace('w=500&h=1100', 'w=1200&h=2600'); // load bigger version
+  lbImg.alt = alt;
+  lb.classList.add('nj-lb-open');
+  document.body.style.overflow = 'hidden';
+}
+function closeLightbox() {
+  lb.classList.remove('nj-lb-open');
+  document.body.style.overflow = '';
+  lbImg.src = '';
+}
+
+lbClose.addEventListener('click', closeLightbox);
+// click on the dark backdrop (not on the image itself) also closes
+lb.addEventListener('click', e => { if(e.target === lb) closeLightbox(); });
+// Escape key closes
+document.addEventListener('keydown', e => { if(e.key === 'Escape') closeLightbox(); });
+
+})();
+    </script>
+</body>
+</html>
